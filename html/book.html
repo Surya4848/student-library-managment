@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>📚 LibraryMS</h2>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="books.html">📚 Books</a>
+    <a href="students.html">👨‍🎓 Students</a>
+    <a href="issue-book.html">📖 Issue Book</a>
+    <a href="return-book.html">📥 Return Book</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="index.html">🚪 Logout</a>
+
+</div>
+
+<div class="main-content">
+
+<header class="topbar">
+    <h2>Book Management</h2>
+</header>
+
+<div class="book-form">
+
+    <h3>Add New Book</h3>
+
+    <form>
+
+        <input type="text" placeholder="Book ID">
+
+        <input type="text" placeholder="Book Name">
+
+        <input type="text" placeholder="Author">
+
+        <input type="text" placeholder="Category">
+
+        <input type="number" placeholder="Quantity">
+
+        <button class="btn">Add Book</button>
+
+    </form>
+
+</div>
+
+<div class="book-list">
+
+<h3>Book List</h3>
+
+<input type="text" placeholder="Search Book..." class="search-box">
+
+<table>
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Book Name</th>
+<th>Author</th>
+<th>Category</th>
+<th>Quantity</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>B001</td>
+<td>Java Programming</td>
+<td>James Gosling</td>
+<td>Programming</td>
+<td>10</td>
+<td>Available</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>B002</td>
+<td>Python Basics</td>
+<td>Guido van Rossum</td>
+<td>Programming</td>
+<td>8</td>
+<td>Available</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+<tr>
+<td>B003</td>
+<td>Database Systems</td>
+<td>Navathe</td>
+<td>Database</td>
+<td>5</td>
+<td>Issued</td>
+<td>
+<button class="edit-btn">Edit</button>
+<button class="delete-btn">Delete</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
