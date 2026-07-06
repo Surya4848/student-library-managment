@@ -5,22 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Login</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
 </head>
 <body>
 
 <header>
+
     <div class="logo">
         <h2>📚 LibraryMS</h2>
     </div>
 
     <nav>
+
         <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="admin-login.html">Admin Login</a></li>
+
+            <li><a href="basic.html">Home</a></li>
+            <li><a href="admin.html">Admin Login</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
+
         </ul>
+
     </nav>
+
 </header>
 
 <section class="login-page">
@@ -29,16 +37,28 @@
 
         <h2>Student Login</h2>
 
-        <form>
+        <form action="dashboard.html" method="get">
 
             <div class="input-box">
+
                 <label>Student ID</label>
-                <input type="text" placeholder="Enter Student ID">
+
+                <input
+                    type="text"
+                    placeholder="Enter Student ID"
+                    required>
+
             </div>
 
             <div class="input-box">
+
                 <label>Password</label>
-                <input type="password" placeholder="Enter Password">
+
+                <input
+                    type="password"
+                    placeholder="Enter Password"
+                    required>
+
             </div>
 
             <button type="submit" class="btn">
@@ -57,7 +77,9 @@
 </section>
 
 <footer>
+
     <p>© 2026 Student Library Management System</p>
+
 </footer>
 
 </body>
