@@ -1,4 +1,3 @@
-// Sample Data
 let books = [];
 let students = [];
 

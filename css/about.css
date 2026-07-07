@@ -1,0 +1,53 @@
+/* ==========================
+   ABOUT PAGE
+========================== */
+
+.about-container{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.about-container h3{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.about-container p{
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.about-card{
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.about-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.about-card h4{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+}
